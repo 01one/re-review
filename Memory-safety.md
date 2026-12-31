@@ -491,12 +491,3 @@ Release flags make attacks harder, but they do not remove bugs. With `-Werror`, 
 4. Reproduce in a separate test environment.
 5. Fix the root cause and add a regression test.
 6. Release, monitor and rotate exposed secrets.
-
-## References
-
-- Microsoft Security Response Center, 2019: [A proactive approach to more secure code](https://msrc.microsoft.com/blog/2019/07/a-proactive-approach-to-more-secure-code). About 70% of the vulnerabilities Microsoft assigns a CVE each year are memory safety issues.
-- The Chromium Projects: [Memory safety](https://chromium.org/Home/chromium-security/memory-safety). Around 70% of high severity security bugs are memory unsafety problems (912 high or critical bugs since 2015).
-- OpenSSL: [Security advisory, 7 April 2014](https://wiki.openssl.org/index.php/SECADV_20140407). A missing bounds check in the TLS heartbeat extension could reveal up to 64k of memory.
-- CERT/CC: [Vulnerability note VU#720951](https://kb.cert.org/vuls/id/720951). Heartbleed, CVE-2014-0160.
-
-The Microsoft and Chromium figures describe the periods those teams studied, not today's numbers.
